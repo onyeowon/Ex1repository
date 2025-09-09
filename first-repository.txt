@@ -1,0 +1,5 @@
+def print_hello():
+    printf("Hello WOrld!!")
+
+    if __name__ == '__main__':
+        print_hello()
