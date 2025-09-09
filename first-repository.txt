@@ -1,5 +1,8 @@
 def print_hello():
     printf("Hello WOrld!!")
 
+def print_KIT():
+    print("Kumoh NAtional Institute of Technology.")
+
     if __name__ == '__main__':
-        print_hello()
+        print_KIT()
